@@ -1,0 +1,12 @@
+{
+  "name": "ics-doctor",
+  "description": "Diagnoses and repairs calendar (.ics) files.",
+  "owner": { "name": "hamzaalisayeed-eng" },
+  "plugins": [
+    {
+      "name": "ics-doctor",
+      "source": "./",
+      "description": "Finds out why a calendar (.ics) file imports wrong, shows the dates it really schedules, and repairs it into a new file."
+    }
+  ]
+}
